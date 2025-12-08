@@ -1,6 +1,7 @@
 import numpy as np
 
 #test
+#hello this is lawrence
 
 N = 100
 x = np.linspace(0, 2*np.pi, N)
