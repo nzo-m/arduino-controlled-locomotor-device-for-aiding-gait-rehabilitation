@@ -1,0 +1,17 @@
+C:\Users\lexci\source\repos\Gait Rehab GUI\Gait Rehab GUI\bin\Debug\net10.0-windows\Gait Rehab GUI.exe
+C:\Users\lexci\source\repos\Gait Rehab GUI\Gait Rehab GUI\bin\Debug\net10.0-windows\Gait Rehab GUI.deps.json
+C:\Users\lexci\source\repos\Gait Rehab GUI\Gait Rehab GUI\bin\Debug\net10.0-windows\Gait Rehab GUI.runtimeconfig.json
+C:\Users\lexci\source\repos\Gait Rehab GUI\Gait Rehab GUI\bin\Debug\net10.0-windows\Gait Rehab GUI.dll
+C:\Users\lexci\source\repos\Gait Rehab GUI\Gait Rehab GUI\bin\Debug\net10.0-windows\Gait Rehab GUI.pdb
+C:\Users\lexci\source\repos\Gait Rehab GUI\Gait Rehab GUI\obj\Debug\net10.0-windows\Gait_Rehab_GUI.Form1.resources
+C:\Users\lexci\source\repos\Gait Rehab GUI\Gait Rehab GUI\obj\Debug\net10.0-windows\Gait_Rehab_GUI.Resources.resources
+C:\Users\lexci\source\repos\Gait Rehab GUI\Gait Rehab GUI\obj\Debug\net10.0-windows\Gait Rehab GUI.vbproj.GenerateResource.cache
+C:\Users\lexci\source\repos\Gait Rehab GUI\Gait Rehab GUI\obj\Debug\net10.0-windows\Gait Rehab GUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lexci\source\repos\Gait Rehab GUI\Gait Rehab GUI\obj\Debug\net10.0-windows\Gait Rehab GUI.AssemblyInfoInputs.cache
+C:\Users\lexci\source\repos\Gait Rehab GUI\Gait Rehab GUI\obj\Debug\net10.0-windows\Gait Rehab GUI.AssemblyInfo.vb
+C:\Users\lexci\source\repos\Gait Rehab GUI\Gait Rehab GUI\obj\Debug\net10.0-windows\Gait Rehab GUI.vbproj.CoreCompileInputs.cache
+C:\Users\lexci\source\repos\Gait Rehab GUI\Gait Rehab GUI\obj\Debug\net10.0-windows\Gait Rehab GUI.dll
+C:\Users\lexci\source\repos\Gait Rehab GUI\Gait Rehab GUI\obj\Debug\net10.0-windows\refint\Gait Rehab GUI.dll
+C:\Users\lexci\source\repos\Gait Rehab GUI\Gait Rehab GUI\obj\Debug\net10.0-windows\Gait Rehab GUI.pdb
+C:\Users\lexci\source\repos\Gait Rehab GUI\Gait Rehab GUI\obj\Debug\net10.0-windows\Gait Rehab GUI.genruntimeconfig.cache
+C:\Users\lexci\source\repos\Gait Rehab GUI\Gait Rehab GUI\obj\Debug\net10.0-windows\ref\Gait Rehab GUI.dll
